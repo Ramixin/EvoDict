@@ -1,0 +1,10 @@
+[package]
+name = "EvoDict"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+inquire = "0.9.4"
+clearscreen = "4.0.5"
